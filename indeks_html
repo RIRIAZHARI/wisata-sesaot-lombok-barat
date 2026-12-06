@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta Charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> Desa Wisata Sesaot</title>
+	<link rel="stylesheet"href="styles.css">
+	<nav class="navbar" aria-label="Navigasi Utama">
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#sejarah">Sejarah</a></li>
+            <li><a href="#fasilitas">Lokasi</a></li>
+        </ul>
+    </nav>
+</head>
+
+<main>
+<body>
+	 <header class="site-header">
+		<h1>Desa Wisata Sesaot Lombok Barat</h1>
+		<p>Desa Wisata Sesaot di Lombok Barat menawarkan pesona alam yang asri berpadu dengan kehidupan masyarakat yang masih menjaga tradisi lokal.Di desa ini, Anda dapat menikmati udara pegunungan yang sejuk, menjelajahi kawasan hutan lindung Sesaot, sekaligus merasakan suasana pedesaan yang tenang.
+		Sejak dahulu, Desa Sesaot dikenal sebagai wilayah yang memiliki banyak sumber mata air alami. Mata air tersebut berasal dari kawasan hutan di sekitar desa dan menjadi sumber kehidupan bagi masyarakat setempat.
+		Seiring waktu, kawasan ini mulai dimanfaatkan sebagai tempat rekreasi yang dikenal dengan Pusat Rekreasi Masyarakat (PUREKMAS). Tempat ini menjadi salah satu lokasi favorit untuk menikmati suasana alam yang sejuk dengan aliran air yang jernih.
+		Melihat potensi alam yang dimiliki, pemerintah daerah bersama masyarakat kemudian mengembangkan Desa Sesaot sebagai desa wisata berbasis masyarakat. Pengembangan ini bertujuan untuk memperkenalkan potensi alam dan budaya desa sekaligus meningkatkan kesejahteraan masyarakat setempat.</p>
+	<a href="#sejarah" class="tombol">Sejarah</a>
+	</header>
+	 <section id="Sejarah" class="hero"> 
+	<img src="air.jfif" width="300">
+	<img src="bangunan.jfif" width="300">
+	<img src="pemandian.jfif" width="300">
+  <section id="beranda" class="hero">  
+	<h2>Budaya dan Kehidupan Masyarakat Desa Sesaot </h2>
+	<p>Kehidupan masyarakat Desa Sesaot masih sangat dipengaruhi oleh budaya Suku Sasak, yang merupakan kelompok etnis utama di Pulau Lombok. Nilai kebersamaan, gotong royong, serta tradisi lokal masih menjadi bagian penting dalam kehidupan sehari-hari masyarakat desa.
+	Selain menjaga tradisi budaya, masyarakat juga mengembangkan berbagai kegiatan ekonomi kreatif. Beberapa di antaranya berupa kain tenun, kerajinan anyaman rotan seperti keranjang, tas kecil, hingga hiasan rumah yang dibuat secara tradisional.
+	Kuliner khas Sasak juga menjadi bagian dari kehidupan masyarakat desa. Salah satu hidangan yang cukup dikenal adalah sate bulayak, yaitu sate yang disajikan dengan lontong khas yang dibungkus daun aren serta bumbu kacang yang kaya rempah.</p>
+	<h3>Fasilitas yang Ada di Desa Wisata Sesaot</h3>
+	<div class="grid-container">
+	<div class="item">Untuk mendukung kegiatan wisata, Desa Wisata Sesaot telah dilengkapi dengan berbagai fasilitas yang memudahkan Anda menikmati aktivitas di kawasan desa.</div>
+	<div class="item">Beberapa fasilitas yang tersedia antara lain area parkir, balai pertemuan, jalur jungle tracking, kamar mandi umum, mushola, serta area kuliner lokal. Selain itu, terdapat juga beberapa spot foto dan area rekreasi alam yang dapat digunakan untuk menikmati pemandangan sekitar.</div>
+	<div class="item">Desa ini juga menyediakan homestay yang dikelola oleh masyarakat setempat, sehingga Anda dapat merasakan pengalaman tinggal di desa sekaligus mengenal kehidupan masyarakat lokal secara lebih dekat.</div>
+<a href="#sejarah" class="tombol">Beranda</a>
+<main>
+</body>
+</section>
+  <section id="lokasi" class="informasi">
+            <h2>Lokasi Desa Sesaot Lombok  Barat</h2>
+            <p>Sesaot, Kec. Narmada, Kab. Lombok Barat, NTB .</p>
+            <a class="tombol" href="https://maps.app.goo.gl/8BSvTfCVpjV5p7rXA" target="_blank" rel="noopener noreferrer">
+                Lihat Lokasi di Google Maps
+            </a>
+        </section>
+
+        <section id="kontak" class="kontak">
+            <h2>Informasi dan Kontak</h2>
+            <p>Untuk informasi lebih lanjut mengenai Desa Sesaot, 
+			silakan mengunjungi laman resmi pengelola Desa wisata Sesaot</p>
+            <p>
+                <a href="https://www.indonesia.travel/id/id/tourism-village/desa-wisata-sesaot" target="_blank" rel="noopener noreferrer">
+                    Situs Resmi Desa Wisata Sesaot
+                </a>
+            </p>
+        </section>
+    </main>
+
+</body>
+</html>
